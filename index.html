@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VÉLYNN HAIR</title>
+<meta name="claude:search" content="Site bilingue français et anglais de la marque VÉLYNN HAIR : bundles et perruques en Virgin Hair et Raw Hair (cambodgien, indien, vietnamien), sur commande. Pages accueil, la marque, tarifs en FCFA et en euros avec textures par collection, personnalisation, paiement et contact, dans des tons beige, taupe et marron. Le formulaire permet de choisir collection, longueur, type de lace, closure ou frontale, densité et texture, puis de copier le récapitulatif.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f2ebe1,#1c1410);--bg2:light-dark(#e4d8c8,#2a1f19);--ink:light-dark(#3b2a20,#efe4d6);
+--soft:light-dark(#6e5c50,#c4b2a2);--taupe:light-dark(#a3917f,#7d6b5c);--choc:light-dark(#4a3326,#120c09);
+--on-choc:#f2ebe1;--acc:light-dark(#9c6b3c,#d6a46d);--line:light-dark(#d3c4b1,#3e3029);--card:light-dark(#faf6f0,#251b16)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;margin:0 0 .5em}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:22px}
+p{max-width:66ch;margin:0 0 1em}
+a{color:inherit}
+img,svg{max-width:100%}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.todo{background:light-dark(#fff3c4,#4a3d12);color:light-dark(#5a4500,#ffe7a0);border-radius:4px;padding:0 .35em;font-size:.9em;white-space:nowrap}
+.note{font-size:14px;color:var(--soft)}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:var(--choc);color:var(--on-choc)}
+header .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Marcellus,serif;font-size:22px}
+.lg{display:block;background:currentColor;-webkit-mask:url(logo.png) center/contain no-repeat;mask:url(logo.png) center/contain no-repeat;aspect-ratio:699/192}
+.logo .lg{width:170px}
+.big{width:min(100%,520px);color:var(--ink);margin-bottom:20px}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+@media(max-width:700px){header{position:static}nav{order:3;width:100%;margin-left:0}.lang{margin-left:auto}}
+nav a{text-decoration:none;padding:10px 12px;border-radius:999px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav a[aria-current]{background:#f2ebe1;color:#4a3326}
+nav a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.opt:focus-within{outline:3px solid var(--acc);outline-offset:2px}
+
+.lang{display:flex;gap:2px;background:#3a281e;border-radius:999px;padding:3px}
+.lang button{min-height:38px;min-width:44px;border:0;border-radius:999px;background:transparent;color:#f2ebe1;font:500 14px Jost,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:#f2ebe1;color:#4a3326}
+.feat{margin:6px 0 14px;padding-left:1.1em;font-size:15px}.feat li{margin-bottom:4px}
+.texh{font-size:14px!important;color:var(--soft);margin:0 0 8px!important;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}.chips span{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--bg2)}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero p{font-size:18px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;background:var(--choc);color:var(--on-choc);text-decoration:none;font:500 16px Jost,sans-serif;border:0;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.art{background:var(--bg2);border-radius:28px;overflow:hidden;aspect-ratio:1/1}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.art{max-height:420px;aspect-ratio:auto}}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:24px}
+.steps div{border-top:2px solid var(--taupe);padding-top:14px}
+.steps b{display:block;font-family:Marcellus,serif;font-size:21px;font-weight:400;margin-bottom:4px}
+.dark{background:var(--choc);color:var(--on-choc)}.dark p{color:#d9cbbb}
+.taupe{background:var(--bg2)}
+
+/* tarifs */
+.tables{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:24px}
+.tbl h3 small{display:block;font:15px Jost,sans-serif;color:var(--soft);margin-top:4px}
+.tbl p{font-size:15px;color:var(--soft);margin:12px 0 0}
+.tbl{background:var(--card);border-radius:18px;padding:22px;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:10px 6px;border-bottom:1px solid var(--line)}
+th{font-weight:500;color:var(--soft);font-size:14px}
+td:last-child,th:last-child{text-align:right}
+td{font-variant-numeric:tabular-nums}
+#cur .btn{min-height:44px;padding:0 18px}#cur .btn[aria-pressed=false]{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+[hidden]{display:none!important}
+
+/* form */
+.cfg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:860px){.cfg{grid-template-columns:minmax(0,1fr)}}
+fieldset{border:0;margin:0 0 26px;padding:0}
+legend{font-family:Marcellus,serif;font-size:22px;margin-bottom:10px;padding:0}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{position:relative;border-radius:999px}
+.opt input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opt span{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--card);font-size:15px}
+.opt input:checked+span{background:var(--choc);color:var(--on-choc);border-color:var(--choc)}
+.len{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+input[type=range]{flex:1;min-width:200px;accent-color:var(--acc);height:44px}
+.len output{font-family:Marcellus,serif;font-size:28px;min-width:5ch}
+label.f{display:block;font-size:15px;color:var(--soft);margin-bottom:12px}
+label.f input,label.f textarea{display:block;width:100%;margin-top:4px;font:16px Jost,sans-serif;padding:12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 16px}
+aside.sum{position:sticky;top:84px;background:var(--choc);color:var(--on-choc);border-radius:22px;padding:24px}
+aside.sum dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0 0 18px}
+aside.sum dt{color:#c9b49c;font-size:14px}aside.sum dd{margin:0;text-align:right}
+aside.sum .btn{background:#f2ebe1;color:#4a3326;width:100%}
+#msg{min-height:1.5em;font-size:14px;color:#e8d4b8;margin:10px 0 0}
+@media(max-width:860px){aside.sum{position:static}}
+
+/* contact */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.cards div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.cards a{font-size:18px;overflow-wrap:anywhere;text-underline-offset:3px}
+.cards b{display:block;color:var(--soft);font-weight:500;font-size:14px;margin-bottom:4px}
+
+footer{background:var(--choc);color:#d9cbbb;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+section[data-page]{display:none}section[data-page].on{display:block}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#accueil" aria-label="VÉLYNN HAIR" ><span class="lg"></span></a>
+  <nav id="nav">
+    <a href="#accueil" data-en="Home">Accueil</a><a href="#a-propos" data-en="The brand">La marque</a><a href="#tarifs" data-en="Prices">Tarifs</a><a href="#personnaliser" data-en="Customize">Personnaliser</a><a href="#paiement" data-en="Payment">Paiement</a><a href="#contact" data-en="Contact">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" lang="fr">FR</button><button type="button" data-l="en" lang="en">EN</button></div>
+</div></header>
+
+<main>
+<!-- ACCUEIL -->
+<section data-page="accueil">
+  <div class="band"><div class="wrap hero">
+    <div>
+      <span class="lg big" role="img" aria-label="VÉLYNN HAIR"></span>
+      <h1 data-en="Bundles and wigs, made to order">Bundles et perruques, sur commande</h1>
+      <p data-en="Virgin Hair and Raw Hair (Cambodian, Indian, Vietnamese). Choose the length, lace or closure, density and texture: your order is prepared to your wishes.">Virgin Hair et Raw Hair (cambodgien, indien, vietnamien). Choisissez la longueur, la lace ou la closure, la densité et la texture : votre commande est préparée selon vos envies.</p>
+      <div class="row"><a class="btn" href="#personnaliser" data-en="Customize my wig">Personnaliser ma perruque</a><a class="btn alt" href="#tarifs" data-en="See prices">Voir les tarifs</a></div>
+    </div>
+    <div class="art">
+      <svg viewBox="0 0 400 400" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration : perruque longue ondulée sur une tête de présentation" data-en-label="Illustration: long wavy wig on a display head">
+        <defs>
+          <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a3b2a"/><stop offset="1" stop-color="#2e1d14"/></linearGradient>
+          <linearGradient id="skin" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d9c6b0"/><stop offset="1" stop-color="#bfa78f"/></linearGradient>
+        </defs>
+        <rect width="400" height="400" fill="#e4d8c8"/>
+        <circle cx="300" cy="90" r="120" fill="#ece2d4"/>
+        <ellipse cx="200" cy="372" rx="120" ry="16" fill="#cbbba6"/>
+        <rect x="186" y="300" width="28" height="64" rx="6" fill="#8c7764"/>
+        <ellipse cx="200" cy="364" rx="58" ry="10" fill="#6e5b4b"/>
+        <path d="M118 150 C110 230 96 280 118 340 C140 352 160 330 158 300 L242 300 C240 330 260 352 282 340 C304 280 290 230 282 150 Z" fill="url(#hair)"/>
+        <path d="M200 92 C246 92 268 128 266 176 C264 230 238 266 200 270 C162 266 136 230 134 176 C132 128 154 92 200 92 Z" fill="url(#skin)"/>
+        <path d="M200 92 C246 92 268 128 266 176 C264 230 238 266 200 270 Z" fill="#a99079" opacity=".35"/>
+        <rect x="182" y="262" width="36" height="42" fill="#bfa78f"/>
+        <path d="M146 150 C160 118 240 118 254 150" fill="none" stroke="#e8dccb" stroke-width="3" stroke-dasharray="4 5"/>
+        <path d="M200 70 C140 70 108 110 112 168 C114 210 104 250 92 290 C110 300 128 290 134 270 C142 240 140 200 146 160 C156 120 180 110 200 108 Z" fill="#4a3022"/>
+        <path d="M200 70 C260 70 292 110 288 168 C286 210 296 250 308 290 C290 300 272 290 266 270 C258 240 260 200 254 160 C244 120 220 110 200 108 Z" fill="#3a251a"/>
+        <path d="M120 180 C112 200 132 214 122 236 M126 240 C116 258 134 270 124 290 M278 180 C288 200 268 214 278 236 M274 240 C284 258 266 270 276 290" fill="none" stroke="#8a6048" stroke-width="3" stroke-linecap="round"/>
+        <path d="M170 80 C150 90 132 110 126 140" fill="none" stroke="#9a6e52" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+        <g font-family="Jost, sans-serif" font-size="14" fill="#4a3326">
+          <line x1="254" y1="130" x2="318" y2="112" stroke="#4a3326"/><text x="322" y="116">Lace</text>
+          <line x1="300" y1="240" x2="336" y2="240" stroke="#4a3326"/><text x="340" y="244">Texture</text>
+          <line x1="96" y1="300" x2="46" y2="320" stroke="#4a3326"/><text x="18" y="338" data-en="Length">Longueur</text>
+        </g>
+      </svg>
+    </div>
+  </div></div>
+  <div class="band taupe"><div class="wrap">
+    <h2 data-en="How it works">Comment ça marche</h2>
+    <div class="steps">
+      <div><b data-en="You choose">Vous choisissez</b><span data-en="Length, lace or closure, density and texture in the form.">Longueur, lace ou closure, densité et texture dans le formulaire.</span></div>
+      <div><b data-en="You send">Vous envoyez</b><span data-en="Copy the summary and send it by message or email.">Copiez le récapitulatif et envoyez-le par message ou par e-mail.</span></div>
+      <div><b data-en="We confirm">Nous confirmons</b><span data-en="The total price and lead time are confirmed according to the price list.">Le prix total et le délai vous sont confirmés selon la grille tarifaire.</span></div>
+      <div><b data-en="You pay">Vous payez</b><span data-en="Wave, Orange Money, PayPal, Revolut or bank transfer.">Wave, Orange Money, PayPal, Revolut ou virement bancaire.</span></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- A PROPOS -->
+<section data-page="a-propos">
+  <div class="band"><div class="wrap">
+    <h1 data-en="The brand">La marque</h1>
+    <p data-en="VÉLYNN HAIR is a brand specialised in hair beauty, born from a vision where quality, elegance and authenticity meet.">VÉLYNN HAIR est une marque spécialisée dans la beauté capillaire, née d’une vision où la qualité, l’élégance et l’authenticité se rencontrent.</p>
+    <p data-en="Through a premium selection of Virgin Hair and Raw Hair, we offer hair extensions and wigs designed to enhance every woman, while respecting her identity and individuality.">À travers une sélection premium de Virgin Hair et de Raw Hair, nous proposons des extensions capillaires et des perruques pensées pour sublimer chaque femme, tout en respectant son identité et sa singularité.</p>
+    <p data-en="Our approach is built on close attention to detail and a personalised experience. Available exclusively to order, our collections adapt to your wishes, your style and your requirements.">Notre approche repose sur une attention particulière portée aux détails et une expérience personnalisée. Disponibles exclusivement sur commande, nos collections s’adaptent à vos envies, à votre style et à vos exigences.</p>
+    <p data-en="More than a hair brand, VÉLYNN embodies a vision of discreet, timeless and refined luxury.">Plus qu’une marque de cheveux, VÉLYNN incarne une vision du luxe discret, intemporel et raffiné.</p>
+    <p style="font-family:Marcellus,serif;font-size:24px">Luxury in every strand.</p>
+  </div></div>
+  <div class="band dark"><div class="wrap">
+    <h2 data-en="What we offer">Ce que nous proposons</h2>
+    <div class="steps">
+      <div><b>Bundles</b><span data-en="Hair sold per bundle, from 10 to 40 inches depending on the collection.">Mèches vendues au bundle, de 10 à 40 pouces selon la collection.</span></div>
+      <div><b data-en="Wigs">Perruques (wigs)</b><span data-en="Customised: HD or transparent lace, closure, frontal or full lace, length, density and texture.">Personnalisées : lace HD ou transparente, closure, frontale ou full lace, longueur, densité et texture.</span></div>
+      <div><b data-en="Made to order only">Sur commande uniquement</b><span data-en="Every order is prepared according to your choices.">Chaque commande est préparée selon vos choix.</span></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- TARIFS -->
+<section data-page="tarifs">
+  <div class="band"><div class="wrap">
+    <h1 data-en="Prices">Tarifs</h1>
+    <p data-en="Price per bundle. Express delivery: 20,000 FCFA / €30.">Prix par bundle. Livraison express : 20 000 FCFA / 30 €.</p>
+    <div class="row" id="cur" role="group" aria-label="Devise" style="margin-bottom:20px"></div>
+    <div class="tables" id="tables"></div>
+  </div></div>
+</section>
+
+<!-- PERSONNALISER -->
+<section data-page="personnaliser">
+  <div class="band"><div class="wrap">
+    <h1 data-en="Customize my wig">Personnaliser ma perruque</h1>
+    <div class="cfg">
+      <form id="form" novalidate>
+        <fieldset><legend data-en="Product">Produit</legend><div class="opts" id="prod"></div></fieldset>
+        <fieldset><legend>Collection</legend><div class="opts" id="col"></div></fieldset>
+        <fieldset><legend data-en="Hair length">Longueur des mèches</legend>
+          <div class="len"><input type="range" id="len" min="10" max="30" step="2" value="20" aria-label="Longueur en pouces" data-en-label="Length in inches"><output id="lenOut">20"</output></div>
+          <p class="note" data-en="In inches (1 inch = 2.54 cm). Available lengths depend on the collection.">En pouces (1 pouce = 2,54 cm). Longueurs disponibles selon la collection.</p>
+        </fieldset>
+        <fieldset class="wig"><legend data-en="Lace type">Type de lace</legend><div class="opts" id="lt"></div></fieldset>
+        <fieldset class="wig"><legend data-en="Closure, frontal or full lace">Closure, frontale ou full lace</legend><div class="opts" id="lace"></div></fieldset>
+        <fieldset class="wig"><legend data-en="Density">Densité</legend><div class="opts" id="dens"></div></fieldset>
+        <fieldset class="bun"><legend data-en="Number of bundles">Nombre de bundles</legend><label class="f" style="max-width:160px"><span data-en="Quantity">Quantité</span><input type="number" id="qty" min="1" max="10" value="3" inputmode="numeric"></label></fieldset>
+        <fieldset><legend>Texture</legend><div class="opts" id="tex"></div><p class="note" id="texNote"></p></fieldset>
+        <fieldset><legend data-en="Your details">Vos coordonnées</legend>
+          <div class="two">
+            <label class="f"><span data-en="Name">Nom</span><input id="name" autocomplete="name"></label>
+            <label class="f"><span data-en="Phone or email">Téléphone ou e-mail</span><input id="reach" autocomplete="email"></label>
+          </div>
+          <label class="f"><span data-en="Details (colour, head size, desired date…)">Précisions (couleur, tour de tête, date souhaitée…)</span><textarea id="notes" rows="3"></textarea></label>
+        </fieldset>
+      </form>
+      <aside class="sum" aria-live="polite">
+        <h3 id="sumT">Votre perruque</h3>
+        <dl id="sum"></dl>
+        <p id="price" style="font-size:15px;color:#d9cbbb"></p>
+        <button class="btn" id="copy" type="button" data-en="Copy the summary">Copier le récapitulatif</button>
+        <p id="msg"></p>
+      </aside>
+    </div>
+  </div></div>
+</section>
+
+<!-- PAIEMENT -->
+<section data-page="paiement">
+  <div class="band"><div class="wrap">
+    <h1 data-en="Payment">Paiement</h1>
+    <p data-en="We accept the following payment methods.">Nous acceptons les moyens de paiement suivants.</p>
+    <div class="cards">
+      <div><b>Mobile money</b>Wave</div>
+      <div><b>Mobile money</b>Orange Money</div>
+      <div><b data-en="Online">En ligne</b>PayPal</div>
+      <div><b data-en="Bank">Banque</b><span data-en="Revolut or bank transfer">Revolut ou virement bancaire</span></div>
+    </div>
+  </div></div>
+  <div class="band taupe"><div class="wrap">
+    <h2 data-en="How to pay">Comment payer</h2>
+    <div class="steps">
+      <div><b data-en="You order">Vous commandez</b><span data-en="Send your customisation summary (see Contact page).">Envoyez votre récapitulatif de personnalisation (voir page Contact).</span></div>
+      <div><b data-en="We confirm">Nous confirmons</b><span data-en="The total price, delivery included, and the lead time are confirmed.">Le prix total, livraison comprise, et le délai vous sont confirmés.</span></div>
+      <div><b data-en="You pay">Vous payez</b><span data-en="With the method of your choice. Full payment is preferred.">Par le moyen de votre choix. Le paiement total est demandé de préférence.</span></div>
+      <div><b data-en="We prepare">Nous préparons</b><span data-en="Your order is prepared according to your choices.">Votre commande est préparée selon vos choix.</span></div>
+    </div>
+  </div></div>
+  <div class="band dark"><div class="wrap">
+    <h2 data-en="Terms">Conditions</h2>
+    <p data-en="Our products are prepared exclusively to order and to your choices: &lt;b&gt;no refunds&lt;/b&gt; are possible.">Nos produits sont préparés exclusivement sur commande et selon vos choix : <b>aucun remboursement</b> n’est possible.</p>
+    <p data-en="Take the time to check your summary (collection, length, texture, lace, closure or frontal, density) before paying.">Prenez le temps de vérifier votre récapitulatif (collection, longueur, texture, lace, closure ou frontale, densité) avant de payer.</p>
+  </div></div>
+</section>
+
+<!-- CONTACT -->
+<section data-page="contact">
+  <div class="band"><div class="wrap">
+    <h1>Contact</h1>
+    <p data-en="Send your customisation summary or ask your questions by email, on Instagram or on Snapchat.">Envoyez votre récapitulatif de personnalisation ou posez vos questions par e-mail, sur Instagram ou sur Snapchat.</p>
+    <div class="cards">
+      <div><b data-en="Email">E-mail</b><a href="mailto:velynn.hair@gmail.com">velynn.hair@gmail.com</a></div>
+      <div><b>Instagram</b><a href="https://www.instagram.com/velynn.hair/">@velynn.hair</a></div>
+      <div><b>Snapchat</b><a href="https://www.snapchat.com/add/velynnhair">velynnhair</a></div>
+    </div>
+  </div></div>
+</section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <span>© <span id="yr"></span> VÉLYNN HAIR</span>
+  <span>Instagram @velynn.hair · Snapchat velynnhair · velynn.hair@gmail.com</span>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const PAGES=['accueil','a-propos','tarifs','personnaliser','paiement','contact'];
+const show=()=>{
+  const h=location.hash.slice(1),p=PAGES.includes(h)?h:'accueil';
+  document.querySelectorAll('section[data-page]').forEach(s=>s.classList.toggle('on',s.dataset.page===p));
+  document.querySelectorAll('#nav a').forEach(a=>a.getAttribute('href')==='#'+p?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  window.scrollTo(0,0);
+};
+addEventListener('hashchange',show);show();
+$('yr').textContent=new Date().getFullYear();
+
+/* ---------- Langue ---------- */
+let lang='fr';
+try{lang=localStorage.getItem('velynn-lang')||((navigator.language||'').startsWith('en')?'en':'fr')}catch(e){}
+const T={
+  fr:{wig:'Perruque',bundles:'Bundles',yourWig:'Votre perruque',yourBun:'Vos bundles',product:'Produit',length:'Longueur',lacet:'Type de lace',
+    lace:'Closure / frontale',dens:'Densité',qty:'Quantité',both:'FCFA et €',len:'Longueur',textures:'Textures disponibles',
+    texWig:'Textures disponibles (perruques)',curly:'Textures bouclées (deep wave, water wave et toutes les textures « curly ») : + {x} / + {e} par bundle',
+    bundle:'bundle',per:'Prix du bundle',curlyT:'texture bouclée',incl:'dont supplément curly',total:'Total pour {q} {b} avec livraison express',
+    wigNote:' Le prix de la perruque (nombre de bundles, lace, closure ou frontale, montage) est confirmé à la commande, livraison express en plus (20 000 FCFA / 30 €).',
+    copied:'Récapitulatif copié. Collez-le dans votre message (voir page Contact).',nocopy:'Copie impossible ici : sélectionnez le récapitulatif à la main.',
+    order:'Commande VÉLYNN HAIR',name:'Nom',contact:'Contact',notes:'Précisions',texNote:'Textures disponibles pour la collection {c}.',
+    Closure:'Closure',Frontal:'Frontale','Full lace':'Full lace'},
+  en:{wig:'Wig',bundles:'Bundles',yourWig:'Your wig',yourBun:'Your bundles',product:'Product',length:'Length',lacet:'Lace type',
+    lace:'Closure / frontal',dens:'Density',qty:'Quantity',both:'FCFA and €',len:'Length',textures:'Available textures',
+    texWig:'Available textures (wigs)',curly:'Curly textures (deep wave, water wave and all “curly” textures): + {x} / + {e} per bundle',
+    bundle:'bundle',per:'Price per bundle',curlyT:'curly texture',incl:'incl. curly supplement',total:'Total for {q} {b} with express delivery',
+    wigNote:' The wig price (number of bundles, lace, closure or frontal, construction) is confirmed when you order, plus express delivery (20,000 FCFA / €30).',
+    copied:'Summary copied. Paste it into your message (see Contact page).',nocopy:'Copy not possible here: select the summary by hand.',
+    order:'VÉLYNN HAIR order',name:'Name',contact:'Contact',notes:'Details',texNote:'Textures available for the {c} collection.',
+    Closure:'Closure',Frontal:'Frontal','Full lace':'Full lace'}
+};
+const t=(k,v={})=>T[lang][k].replace(/\{(\w+)\}/g,(_,n)=>v[n]);
+const applyLang=()=>{
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-en]').forEach(el=>{
+    if(el.dataset.fr===undefined)el.dataset.fr=el.innerHTML;
+    el.innerHTML=lang==='en'?el.dataset.en:el.dataset.fr;
+  });
+  document.querySelectorAll('[data-en-alt]').forEach(el=>{
+    if(el.dataset.frAlt===undefined)el.dataset.frAlt=el.alt;
+    el.alt=lang==='en'?el.dataset.enAlt:el.dataset.frAlt;
+  });
+  document.querySelectorAll('[data-en-label]').forEach(el=>{
+    if(el.dataset.frLabel===undefined)el.dataset.frLabel=el.getAttribute('aria-label');
+    el.setAttribute('aria-label',lang==='en'?el.dataset.enLabel:el.dataset.frLabel);
+  });
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
+};
+
+/* ---------- Données VÉLYNN HAIR ---------- */
+/* Grilles tarifaires : prix par bundle, livraison non incluse */
+const L=n=>Array.from({length:n},(_,i)=>10+2*i);
+const VIRGIN_TEX=['Straight','Body wave','Deep wave','Burmese curly','Water wave','Loose wave','Loose curly','Natural wave','Pixie curly','Spanish spiral curly','Kinky curly','Kinky straight','Yaki straight','Loose deep wave','Italian curly','Jerry curly','Indian curly','Indian wavy'];
+const COLS=[
+  {id:'virgin',name:'Virgin Hair',tag:'Signature Collection',curly:[2500,5],tex:VIRGIN_TEX,wigTex:true,feat:{fr:[],en:[]},
+   x:[37500,42500,47500,50000,55000,60000,67500,72500,80000,87500,90000,100000,110000,120000,127500,137500],
+   e:[55,65,70,75,85,90,105,110,120,135,135,150,170,185,195,210]},
+  {id:'cambodian',name:'Cambodian Raw Hair',tag:'Exclusive Collection',curly:[3000,5],
+   tex:['Straight','Body wave','Loose wave','Yaki straight','Kinky straight'],
+   feat:{fr:['Jusqu’à 40 pouces','Qualité la plus stable : se décolore le plus blanc, même une débutante peut l’éclaircir jusqu’au #613','Le Raw Hair le plus pur du marché : brillance naturelle, solide et durable, excellent pour le coiffage'],
+         en:['Up to 40 inches','Most stable quality: bleaches the whitest, even beginners can lift it to #613','Purest raw hair on the market: natural shine, strong and durable, excellent for styling']},
+   x:[42500,47500,57500,62500,75000,82500,97500,102500,112500,117500,122500,135000,142500,150000,155000,165000],
+   e:[65,70,90,95,115,125,150,155,170,180,185,205,215,230,235,250]},
+  {id:'vietnamese',name:'Vietnamese Raw Hair',tag:'Exclusive Collection',curly:[3000,5],
+   tex:['Straight','Body wave','Deep wave','Italian curly / Water wave','Indian wavy','Cambodian wavy','Loose wave'],
+   feat:{fr:['Double drawn : plus fourni, avec des pointes pleines','Le plus de volume et la brillance la plus forte'],
+         en:['Double drawn: fuller, with full ends','Highest volume and strongest shine']},
+   x:[42500,45000,52500,62500,70000,85000,95000,105000,112500,117500,125000],
+   e:[65,70,80,95,105,130,145,160,170,180,190]},
+  {id:'indian',name:'Indian Raw Hair',tag:'Exclusive Collection',curly:[3000,5],
+   tex:['Straight','Body wave','Deep wave','Italian curly / Water wave','Burmese curly','Loose wave','Loose curly','Jerry curly','Indian wavy','Yaki straight','Kinky straight'],
+   feat:{fr:['Le Raw Hair au meilleur rapport qualité-prix'],en:['Most cost-effective raw hair']},
+   x:[40000,45000,50000,55000,62500,75000,85000,92500,97500,100000,105000],
+   e:[60,70,75,85,95,115,130,140,150,150,160]},
+];
+COLS.forEach(c=>c.len=L(c.x.length));
+const SHIP=[20000,30];
+const CURLY=['Deep wave','Water wave','Kinky curly','Burmese curly','Loose curly','Pixie curly','Spanish spiral curly','Italian curly','Jerry curly','Indian curly','Italian curly / Water wave'];
+const LACETYPE=['HD lace','Transparent lace'];
+const LACE=[['Closure','2x2'],['Closure','4x4'],['Closure','5x5'],['Closure','6x6'],['Closure','7x7'],['Frontal','13x4'],['Frontal','13x6'],['Full lace','360']];
+const DENS=['180 %','210 %','250 %'];
+const PROD=['wig','bundles'];
+
+const fx=n=>n.toLocaleString(lang==='en'?'en-US':'fr-FR').replace(/\s/g,' ')+' FCFA';
+const fe=n=>lang==='en'?'€'+n:n+' €';
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const laceLabel=v=>{const p=LACE.find(([k,s])=>k+' '+s===v);return p?t(p[0])+' '+p[1]:v};
+
+/* ---------- Tarifs ---------- */
+let cur='both';
+const drawT=()=>{
+  $('cur').innerHTML=[['both',t('both')],['x','FCFA'],['e','€']].map(([k,l])=>`<button class="btn" type="button" data-c="${k}" aria-pressed="${k===cur}">${l}</button>`).join('');
+  $('tables').innerHTML=COLS.map(c=>`<div class="tbl"><h3>${c.name}<small>${c.tag}</small></h3>${
+    c.feat[lang].length?`<ul class="feat">${c.feat[lang].map(f=>`<li>${f}</li>`).join('')}</ul>`:''}
+    <p class="texh">${t('textures')}</p><div class="chips">${c.tex.map(x=>`<span>${x}</span>`).join('')}</div>
+    <table><thead><tr><th>${t('len')}</th>${cur!=='e'?'<th>FCFA</th>':''}${cur!=='x'?'<th>EUR</th>':''}</tr></thead><tbody>${
+    c.len.map((l,i)=>`<tr><td>${l}"</td>${cur!=='e'?`<td>${fx(c.x[i])}</td>`:''}${cur!=='x'?`<td>${fe(c.e[i])}</td>`:''}</tr>`).join('')
+  }</tbody></table><p>${t('curly',{x:fx(c.curly[0]),e:fe(c.curly[1])})}</p></div>`).join('');
+};
+$('cur').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(b){cur=b.dataset.c;drawT()}});
+
+/* ---------- Personnalisation ---------- */
+const KEY='velynn-draft-v2';
+const val=n=>document.querySelector(`[name=${n}]:checked`)?.value;
+const opts=(id,list,lab=v=>v)=>{
+  const was=val(id);
+  $(id).innerHTML=list.map((v,i)=>`<label class="opt"><input type="radio" name="${id}" id="${id}-${i}" value="${esc(v)}"><span>${esc(lab(v))}</span></label>`).join('');
+  const el=[...document.getElementsByName(id)].find(i=>i.value===was)||document.getElementsByName(id)[0];if(el)el.checked=true;
+};
+const col=()=>COLS.find(c=>c.name===val('col'))||COLS[0];
+const buildOpts=()=>{
+  opts('prod',PROD,v=>t(v));opts('col',COLS.map(c=>c.name));opts('lt',LACETYPE);
+  opts('lace',LACE.map(([k,s])=>k+' '+s),laceLabel);opts('dens',DENS);opts('tex',col().tex);
+};
+const get=()=>({prod:val('prod'),col:val('col'),len:$('len').value,lt:val('lt'),lace:val('lace'),dens:val('dens'),tex:val('tex'),
+  qty:$('qty').value,name:$('name').value,reach:$('reach').value,notes:$('notes').value});
+const setForm=s=>{
+  ['prod','col'].forEach(k=>{const el=[...document.getElementsByName(k)].find(i=>i.value===s[k]);if(el)el.checked=true});
+  opts('tex',col().tex);
+  ['lt','lace','dens','tex'].forEach(k=>{const el=[...document.getElementsByName(k)].find(i=>i.value===s[k]);if(el)el.checked=true});
+  ['len','qty','name','reach','notes'].forEach(k=>{if(s[k])$(k).value=s[k]});
+};
+const qn=s=>Math.max(1,Math.min(10,parseInt(s.qty)||1));
+const rows=s=>{
+  const r=[[t('product'),t(s.prod)],['Collection',s.col],[t('length'),`${s.len}" (${Math.round(s.len*2.54)} cm)`]];
+  if(s.prod==='wig')r.push([t('lacet'),s.lt],[t('lace'),laceLabel(s.lace)],[t('dens'),s.dens]);
+  else r.push([t('qty'),`${qn(s)} ${t('bundle')}${qn(s)>1?'s':''}`]);
+  r.push(['Texture',s.tex]);return r;
+};
+const priceLine=s=>{
+  const c=col(),i=c.len.indexOf(+s.len);if(i<0)return '';
+  const k=CURLY.includes(s.tex),x=c.x[i]+(k?c.curly[0]:0),e=c.e[i]+(k?c.curly[1]:0),sep=lang==='en'?':':' :';
+  let p=`${t('per')} ${s.len}" (${c.name}${k?', '+t('curlyT'):''})${sep} ${fx(x)} / ${fe(e)}`+(k?` (${t('incl')} + ${fx(c.curly[0])} / + ${fe(c.curly[1])})`:'')+'.';
+  if(s.prod==='bundles'){const q=qn(s);p+=` ${t('total',{q,b:t('bundle')+(q>1?'s':'')})}${sep} ${fx(x*q+SHIP[0])} / ${fe(e*q+SHIP[1])}.`}
+  return p;
+};
+const render=()=>{
+  const c=col(),r=$('len');r.max=c.len[c.len.length-1];if(+r.value>+r.max)r.value=r.max;
+  if(!c.tex.includes(val('tex'))||$('tex').children.length!==c.tex.length)opts('tex',c.tex);
+  const s=get(),wig=s.prod==='wig';
+  document.querySelectorAll('.wig').forEach(f=>f.hidden=!wig);document.querySelectorAll('.bun').forEach(f=>f.hidden=wig);
+  $('lenOut').textContent=s.len+'"';$('sumT').textContent=wig?t('yourWig'):t('yourBun');
+  $('texNote').textContent=t('texNote',{c:c.name});
+  $('sum').innerHTML=rows(s).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
+  $('price').textContent=priceLine(s)+(wig?t('wigNote'):'');
+  try{localStorage.setItem(KEY,JSON.stringify(s))}catch(e){}
+};
+const text=()=>{const s=get(),sep=lang==='en'?':':' :';return `${t('order')}
+${rows(s).map(([k,v])=>`${k}${sep} ${v}`).join('\n')}
+${priceLine(s)}
+${t('name')}${sep} ${s.name}
+${t('contact')}${sep} ${s.reach}
+${t('notes')}${sep} ${s.notes}`};
+
+const setLang=l=>{
+  lang=l;try{localStorage.setItem('velynn-lang',l)}catch(e){}
+  applyLang();drawT();const s=get();buildOpts();setForm(s);render();$('msg').textContent='';
+};
+document.querySelector('.lang').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(b&&b.dataset.l!==lang)setLang(b.dataset.l)});
+
+applyLang();drawT();buildOpts();
+let saved=window.claude?.hot?.data;
+try{saved=saved&&Object.keys(saved).length?saved:JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){saved=saved||{}}
+setForm(saved||{});
+$('form').addEventListener('input',render);$('form').addEventListener('change',render);
+$('form').addEventListener('submit',e=>e.preventDefault());
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(text());$('msg').textContent=t('copied')}
+  catch(e){$('msg').textContent=t('nocopy')}
+});
+window.claude?.hot?.snapshot?.(()=>get());
+render();
+}
+</script>
+</body>
+</html>
